@@ -71,7 +71,9 @@ replacing 'sde' with your disk as location above.
 Once it completes, it should then work. 
 
 ## Important Notes to the above:
-Note that the Disk geometries for disks below about 8Gb get more complicated. Above this limit, you can usually assume 16 heads and 63 sectors per track, with however many cylinders, but below that, it may actually be different. 
+If you are writing a new image to a disk (IE, not one extracted from its originally), there are some gotchas to worry about. 
+
+Disk geometries for disks below about 8Gb get more complicated. Above this limit, you can usually assume 16 heads and 63 sectors per track, with however many cylinders, but below that, it may actually be different. 
 With this in mind, if you want to create a disk image targeting a physical disk below this, its probably better to initialise IDEDOS on the physical media, extract that to a file, and then use that, as the real geometry is stored in the IDEDOS system partition, and this will be used. 
 
 Any files *created* by this app will have 16 heads and 63 sectors, which means if you write it to anything smaller than about 8Gb, your success may vary. 
