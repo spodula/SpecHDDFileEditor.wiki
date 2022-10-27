@@ -16,7 +16,7 @@ If you have an uninitialised file, you should probably mount it in FUSE and use 
 
 Once, a disk is loaded, the system partition is by default shown. You can either select the partition you want to edit from the box at the top or click on the partition in the list and select "Goto partition"
 
-## Extractinga and writing images from ad to a disk (Linux):
+## Extracting and writing images from ad to a disk (Linux):
 You could in theory run the program directly on the disk as root, although running a Java application as root is not really recommended. 
 
 A safer way is to extract the disk image, edit this, then write it back. 
@@ -30,12 +30,12 @@ If you are using an IDE->SD card adapter on your speccy, that makes life a lot e
 Once the hardware is connected, use the command lsblk to give a list of connected disks. 
 An example list is here: 
 `
-NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS <br>
 sda      8:0    0   1.8T  0 disk 
 └─sda1   8:1    0   1.8T  0 part /data1
 sdb      8:16   0 894.3G  0 disk 
 ├─sdb1   8:17   0 891.7G  0 part 
-├─sdb2   8:18   0   535M  0 part 
+├─sdb2   8:18   0   535M  0 part
 └─sdb3   8:19   0     2G  0 part 
 sdc      8:32   0 465.8G  0 disk 
 ├─sdc1   8:33   0 417.3G  0 part /
@@ -45,6 +45,7 @@ sdd      8:48   0 894.3G  0 disk
 └─sdd1   8:49   0 894.3G  0 part /data
 sde      8:64   1   7.4G  0 disk 
 sr0     11:0    1  1024M  0 rom  
+
 `
 This disk will probably be one of the ones prefixed with 'sd' (so sda, sdb, sdc, sdd and sde) in the above list. 
 sda-sdd can then be excuded as they have partitions that can be identified by Linux, which leaves sde in my case. 
