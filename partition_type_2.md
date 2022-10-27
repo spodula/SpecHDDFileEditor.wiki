@@ -1,0 +1,1 @@
+# IDEDOS swap partition page. 
