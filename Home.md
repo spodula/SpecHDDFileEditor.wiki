@@ -54,18 +54,18 @@ A way of checking this is to remove the drive and then run lsblk again. If you h
 #### Extracting a disk image:
 
 Once you have identified the correct disk, to extract the image, use the dd command as follows:
-`
-sudo dd if=/dev/sde of=filename.img status=progress
-`
+
+`sudo dd if=/dev/sde of=filename.img status=progress`
+
 replacing 'sde' with your disk as location above. 
 
 This should leave you a file of the same size of the disk ready to use. 
 
 #### Writing back a disk image:
 Once your disk image is to your spec, to write a disk, you use the dd command again, but in reverse. 
-`
-sudo dd if=/dev/sde of=filename.img status=progress
-`
+
+`sudo dd of=/dev/sde if=filename.img status=progress`
+
 replacing 'sde' with your disk as location above. 
 
 Once it completes, it should then work. 
