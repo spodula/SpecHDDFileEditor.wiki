@@ -29,8 +29,7 @@ If you are using an IDE->SD card adapter on your speccy, that makes life a lot e
 
 Once the hardware is connected, use the command lsblk to give a list of connected disks. 
 An example list is here: 
-`
-NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS <br>
+`NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
 sda      8:0    0   1.8T  0 disk 
 └─sda1   8:1    0   1.8T  0 part /data1
 sdb      8:16   0 894.3G  0 disk 
@@ -44,9 +43,8 @@ sdc      8:32   0 465.8G  0 disk
 sdd      8:48   0 894.3G  0 disk 
 └─sdd1   8:49   0 894.3G  0 part /data
 sde      8:64   1   7.4G  0 disk 
-sr0     11:0    1  1024M  0 rom  
+sr0     11:0    1  1024M  0 rom`
 
-`
 This disk will probably be one of the ones prefixed with 'sd' (so sda, sdb, sdc, sdd and sde) in the above list. 
 sda-sdd can then be excuded as they have partitions that can be identified by Linux, which leaves sde in my case. 
 
