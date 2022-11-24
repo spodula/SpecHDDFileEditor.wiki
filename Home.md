@@ -16,14 +16,21 @@ If you have an uninitialised file, you should probably mount it in FUSE and use 
 
 Once, a disk is loaded, the system partition is by default shown. You can either select the partition you want to edit from the box at the top or click on the partition in the list and select "Goto partition"
 
-## Extracting and writing images from and to a disk (Linux):
-You could in theory run the program directly on the disk as root, although running a Java application as root is not really recommended. 
+##Reading and writing disk images to physical disks. 
+You could in theory run the program directly on the disk as root (If your running Linux), although running a Java application as root is not really recommended. 
 
 A safer way is to extract the disk image, edit this, then write it back. 
 
 To do this, initially, you need some kind of converter for the disk. If you are using a physical IDE hard disk, you can get a USB adaptor from Ebay** to do this or simply plug the hard drive directly into a PC if your PC still supports it. 
 
 ** Other tat sellers exist..
+
+## Reading and writing raw disk images (Windows):
+There are a number of programs to do this. I would recommend Win32DiskImager
+
+Downloadable here: https://sourceforge.net/projects/win32diskimager/
+
+## Extracting and writing images from and to a disk (Linux):
 
 If you are using an IDE->SD card adaptor on your speccy, that makes life a lot easier as SD card readers are cheap and if you have a laptop, you may have one already. 
 
@@ -68,13 +75,7 @@ Once your disk image is to your spec, to write a disk, you use the dd command ag
 
 replacing 'sde' with your disk as location above. 
 
-Once it completes, it should then work. 
-
-#### Reading and writing raw disk images (Windows):
-There are a number of programs to do this. I would recommend Win32DiskImager
-
-Downloadable here: https://sourceforge.net/projects/win32diskimager/
-
+Once it completes, it should then work.
 
 ## Important Notes to the above:
 If you are writing a new image to a disk (IE, not one extracted from its originally), there are some gotchas to worry about. 
