@@ -70,6 +70,12 @@ replacing 'sde' with your disk as location above.
 
 Once it completes, it should then work. 
 
+#### Reading and writing raw disk images (Windows):
+There are a number of programs to do this. I would recommend Win32DiskImager
+
+Downloadable here: https://sourceforge.net/projects/win32diskimager/
+
+
 ## Important Notes to the above:
 If you are writing a new image to a disk (IE, not one extracted from its originally), there are some gotchas to worry about. 
 
