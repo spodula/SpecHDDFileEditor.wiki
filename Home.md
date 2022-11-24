@@ -16,7 +16,7 @@ If you have an uninitialised file, you should probably mount it in FUSE and use 
 
 Once, a disk is loaded, the system partition is by default shown. You can either select the partition you want to edit from the box at the top or click on the partition in the list and select "Goto partition"
 
-##Reading and writing disk images to physical disks. 
+## Reading and writing disk images to physical disks. 
 You could in theory run the program directly on the disk as root (If your running Linux), although running a Java application as root is not really recommended. 
 
 A safer way is to extract the disk image, edit this, then write it back. 
