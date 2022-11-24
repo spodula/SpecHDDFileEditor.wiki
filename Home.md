@@ -4,7 +4,7 @@ The project SpecHDDFileEditor is used to edit Hard drive images.
 Download the latest version from the Github Release page: https://github.com/spodula/SpecHDDFileEditor/releases
 
 ## Usage:
-Depending on how your java version (11+) is installed, you may just be able to double click on the JAR file.
+Depending on how your java version (11+) is installed, you may just be able to double click on the JAR file. (Note, on Linux, you may need to right click on the icon and check the "Executable" flag. 
 If not, you can use the command line command: 
 `  java -jar SpecHDDFileEditor<version>.jar`
 
