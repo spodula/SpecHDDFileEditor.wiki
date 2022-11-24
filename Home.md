@@ -25,14 +25,14 @@ To do this, initially, you need some kind of converter for the disk. If you are 
 
 ** Other tat sellers exist..
 
+If you are using an IDE->SD card adaptor on your speccy, that makes life a lot easier as SD card readers are cheap and if you have a laptop, you may have one already. an SD card is the method i use. 
+
 ## Reading and writing raw disk images (Windows):
 There are a number of programs to do this. I would recommend Win32DiskImager
 
 Downloadable here: https://sourceforge.net/projects/win32diskimager/
 
 ## Extracting and writing images from and to a disk (Linux):
-
-If you are using an IDE->SD card adaptor on your speccy, that makes life a lot easier as SD card readers are cheap and if you have a laptop, you may have one already. 
 
 Once the hardware is connected, use the command lsblk to give a list of connected disks. 
 An example list is here: 
