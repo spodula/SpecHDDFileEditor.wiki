@@ -5,7 +5,7 @@ The command
 
 starts a script.
 
-#Script commands:
+# Script commands:
 
 ## Load
 
