@@ -24,17 +24,17 @@ This function only applies to IDEDOS Hard disks.
 ### New [disktype]
 This function allows the creation of raw disks. They will be initialised with the default filesystem if floppy/Microdrive, and an IDEDOS system with only the default PLUSIDEDOS entry for hard drives.
 
-#### NEW [HDF8|IMG8|HDF16|IMG16] <c> <h> <s> <Targetfile>
+#### NEW [HDF8|IMG8|HDF16|IMG16] [c] [h] [s] [Targetfile]
 This creates either a Ramsoft HDF disk or a raw disk image in either 8 or 16 bit format. chs are the disk parameters.
 Its probably best to stick to using h=16 and s=63 and just vary the C value. these values will give approximately 1Mb for each value of C
 
-#### NEW [DSK|EDSK] <Targetfile>
+#### NEW [DSK|EDSK] [Targetfile]
 This creates an initialised Amstrad/Sinclair 173K disk in either simple or Extended format.
 
-#### NEW MDF <targetfile>
+#### NEW MDF [targetfile]
 This creates an initalised 128K microdrive cartrage.
 
-#### NEW TRD [40|80] [1|2] <Label> <Filename>
+#### NEW TRD [40|80] [1|2] [Label] [Filename]
 This creates an initialised TR-DOS disk with the specified heads and tracks.
 
 * tracks: 40 or 80. Note, anything other than "80" will default to 40.
