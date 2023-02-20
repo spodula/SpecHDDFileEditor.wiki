@@ -60,14 +60,14 @@ Rename one file to another file.
 ## Add [file] [type] [Params]
 Add a file to the partition.
 
-*file: Filename
-*Type:
+* file: Filename
+* Type:
 ** text - Basic as text
 ** image - Image file as Screen$
 ** NumArray - Numeric array
 ** ChrArray - Character array
 ** Code
-*Params: 
+* Params: 
 ** codeload=<address> Specify the load address for CODE files. 
 ** variable=<X> Specify the name of the variable for filesystems that support it.
 ** line=<line> Specify the line start number for BASIC files
