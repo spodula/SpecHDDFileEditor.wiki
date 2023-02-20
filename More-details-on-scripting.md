@@ -68,16 +68,16 @@ Add a file to the partition.
 4. ChrArray - Character array
 5. Code
 * Params: 
-> codeload=<address> Specify the load address for CODE files. 
+> codeload=[address] Specify the load address for CODE files. 
 >
-> variable=<X> Specify the name of the variable for filesystems that support it.
+> variable=[X] Specify the name of the variable for filesystems that support it.
 >
-> line=<line> Specify the line start number for BASIC files
-> bw=<true|false> When encoding images, treat as black/white or colour
+> line=[line] Specify the line start number for BASIC files
+> bw=[true|false] When encoding images, treat as black/white or colour
 >
 > intensity=[0..100] When encoding images, % intensity where a colour is decided to be light rather than dark.
 >
-> arraylinelimit=<number> Number of columns/rows encountered in CSV files before deciding enough is enough.
+> arraylinelimit=[number] Number of columns/rows encountered in CSV files before deciding enough is enough.
  
 ## Export [targetfolder] [wildcard] [type]
 Export file from the partition
