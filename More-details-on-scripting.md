@@ -69,10 +69,14 @@ Add a file to the partition.
 5. Code
 * Params: 
 > codeload=<address> Specify the load address for CODE files. 
+>
 > variable=<X> Specify the name of the variable for filesystems that support it.
+>
 > line=<line> Specify the line start number for BASIC files
 > bw=<true|false> When encoding images, treat as black/white or colour
+>
 > intensity=[0..100] When encoding images, % intensity where a colour is decided to be light rather than dark.
+>
 > arraylinelimit=<number> Number of columns/rows encountered in CSV files before deciding enough is enough.
  
 ## Export [targetfolder] [wildcard] [type]
@@ -82,12 +86,12 @@ Export file from the partition
 * wildcard: File(s) to exported from the partition. Can be single or multiple.
 * type: how to treat the file on export.
 >  raw       - Raw binary file in the data
-
+>
 >  rawheader - Raw binary file in the data Along with any Microdrive or +3DOS header
-
+>
 >  hex       - Hex dump of the file
-
+>
 >  asm       - A Disassembly of the file
-
+>
 >  astype    - For Basic - Text file, Array - CSV file, code length 6912 - PNG file, All others, Hex
 
