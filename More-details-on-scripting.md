@@ -1,4 +1,4 @@
-Simple scripting can only be done from the command line. 
+> > Simple scripting can only be done from the command line. 
 The command 
 
 'java -jar HDDFileEditor.jar script=<script file>'
@@ -62,29 +62,32 @@ Add a file to the partition.
 
 * file: Filename
 * Type:
-** text - Basic as text
-** image - Image file as Screen$
-** NumArray - Numeric array
-** ChrArray - Character array
-** Code
+1. text - Basic as text
+2. image - Image file as Screen$
+3. NumArray - Numeric array
+4. ChrArray - Character array
+5. Code
 * Params: 
-** codeload=<address> Specify the load address for CODE files. 
-** variable=<X> Specify the name of the variable for filesystems that support it.
-** line=<line> Specify the line start number for BASIC files
-** bw=<true|false> When encoding images, treat as black/white or colour
-** intensity=[0..100] When encoding images, % intensity where a colour is decided to be light rather than dark.
-** arraylinelimit=<number> Number of columns/rows encountered in CSV files before deciding enough is enough.
+> codeload=<address> Specify the load address for CODE files. 
+> variable=<X> Specify the name of the variable for filesystems that support it.
+> line=<line> Specify the line start number for BASIC files
+> bw=<true|false> When encoding images, treat as black/white or colour
+> intensity=[0..100] When encoding images, % intensity where a colour is decided to be light rather than dark.
+> arraylinelimit=<number> Number of columns/rows encountered in CSV files before deciding enough is enough.
  
-
 ## Export [targetfolder] [wildcard] [type]
 Export file from the partition
 
 * targetfolder: The default folder to place the files.The filename will be the same as the filename on the partition.
 * wildcard: File(s) to exported from the partition. Can be single or multiple.
 * type: how to treat the file on export.
- ** raw       - Raw binary file in the data
- ** rawheader - Raw binary file in the data Along with any Microdrive or +3DOS header
- ** hex       - Hex dump of the file
- ** asm       - A Disassembly of the file
- ** astype    - For Basic - Text file, Array - CSV file, code length 6912 - PNG file, All others, Hex
+>  raw       - Raw binary file in the data
+
+>  rawheader - Raw binary file in the data Along with any Microdrive or +3DOS header
+
+>  hex       - Hex dump of the file
+
+>  asm       - A Disassembly of the file
+
+>  astype    - For Basic - Text file, Array - CSV file, code length 6912 - PNG file, All others, Hex
 
