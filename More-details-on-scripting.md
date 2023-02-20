@@ -1,4 +1,4 @@
-> > Simple scripting can only be done from the command line. 
+Simple scripting can only be done from the command line. 
 The command 
 
 'java -jar HDDFileEditor.jar script=<script file>'
