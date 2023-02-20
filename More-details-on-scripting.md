@@ -8,7 +8,7 @@ starts a script.
 # Script commands:
 
 ## Load
-'load <file>'
+load [file]
 
 Load a disk file. This command understands the same disk types as the main program. 
 
