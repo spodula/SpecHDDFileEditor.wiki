@@ -5,6 +5,8 @@ The command
 
 starts a script.
 
+Any line beginning with the '#'character is ignored as are blank lines.
+
 # Script commands:
 
 ## Load
