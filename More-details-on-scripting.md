@@ -59,10 +59,11 @@ Delete the named file(s). Wildcards can be used.
 ## Rename [from] [to]
 Rename one file to another file.
 
-## Add [file] [type] [Params]
+## Add [file] [targetname] [type] [Params]
 Add a file to the partition.
 
 * file: Filename
+* targetname: Filename on the disk
 * Type:
 1. text - Basic as text
 2. image - Image file as Screen$
