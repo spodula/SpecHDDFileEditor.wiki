@@ -27,20 +27,23 @@ This function only applies to IDEDOS Hard disks.
 This function allows the creation of raw disks. They will be initialised with the default filesystem if floppy/Microdrive, and an IDEDOS system with only the default PLUSIDEDOS entry for hard drives.
 
 #### NEW [HDF8|IMG8|HDF16|IMG16] [c] [h] [s] [Targetfile]
-This creates either a Ramsoft HDF disk or a raw disk image in either 8 or 16 bit format. chs are the disk parameters.
+This creates either a Ramsoft HDF disk or a raw disk image in either 8 or 16 bit format. CHS are the disk parameters.
 Its probably best to stick to using h=16 and s=63 and just vary the C value. these values will give approximately 1Mb for each value of C
 
 #### NEW [DSK|EDSK] [Targetfile]
 This creates an initialised Amstrad/Sinclair 173K disk in either simple or Extended format.
 
-#### NEW MDF [targetfile]
-This creates an initalised 128K microdrive cartrage.
+#### NEW MDF [label] [targetfile]
+This creates an initialised 128K microdrive cartrage.
 
 #### NEW TRD [40|80] [1|2] [Label] [Filename]
 This creates an initialised TR-DOS disk with the specified heads and tracks.
 
 * tracks: 40 or 80. Note, anything other than "80" will default to 40.
 * heads: 1 or 2. Note, anything other than 2 will default to 1.
+
+#### NEW TAP [filename]
+Creates a blank TAP file. 
 
 ## Show
 After the script is complete, show the disk. (default is to just close)
@@ -51,7 +54,7 @@ Select a named partition.
 By default, for HDD files, no partition will be selected. For floppy and microdrive files, the data partition will be default selected, so this is unnecessary. 
 
 ## Cat [wildcard]
-Get a catalog of the currently selected partition. Wildcards optional.
+Get a catalogue of the currently selected partition. Wildcards optional.
 
 ## Delete [wildcard|name]
 Delete the named file(s). Wildcards can be used.
