@@ -1,7 +1,8 @@
 The project SpecHDDFileEditor is used to edit Hard drive images. 
 
-## Downloading:
-Download the latest version from the Github Release page: https://github.com/spodula/SpecHDDFileEditor/releases
+'''Topics'''
+
+[[Downloading]]
 
 [[Using the program with the UI]]
 
