@@ -7,6 +7,4 @@ Download the latest version from the Github Release page: https://github.com/spo
 
 [[Using the program from a script]]
 
-[[More details on scripting]]
-
 [[Using with physical disks]]
