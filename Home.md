@@ -5,9 +5,7 @@ Download the latest version from the Github Release page: https://github.com/spo
 
 [[Using the program with the UI]]
 
-## Usage (With a script):
-Scripting can only be done from the command line. You need to run the following command
-'java -jar HDDFileEditor.jar script=<script file>
+[[Using the program from a script]]
 
 [[More details on scripting]]
 
