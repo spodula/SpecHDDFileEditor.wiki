@@ -38,6 +38,6 @@ Import entire other supported disks/tapes using the file -> import another disk 
 
 Note that on the partition page, there is an option to export all partitions of the disk to a folder structure.
 
-
+Imports and exports can be hex dumps, images(where appropriate), Basic decoded text files, and Raw binary data/
 
 
