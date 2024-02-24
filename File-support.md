@@ -10,7 +10,7 @@ This page shows what features of particular disk/tape types are supported as som
 All other partition types can only be examined as Raw files.
 
 ### +3 Disk files (.DSK)
-* +3DOS partitions are fully supported.
+* +3DOS filesystems are fully supported.
 * Bootsectors can be examined
 
 No other partition types are supported
