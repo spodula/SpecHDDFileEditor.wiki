@@ -15,7 +15,7 @@ All other partition types can only be examined as Raw files.
 
 No other partition types are supported
 
-The program will fall back to a raw mode if it cant access it as +3DOS
+The program will fall back to a raw mode if it cant access it as +3DOS (EG, copy protected disks)
 
 ### TR-DOS (Betadisk and Beta128) files (.TRD, .SCL)
 * Supports both 40/80 track and 1/2 head disks. 
