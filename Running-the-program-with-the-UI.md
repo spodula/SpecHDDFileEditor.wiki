@@ -1,5 +1,5 @@
 ## Usage (Using the UI):
-Depending on how your java version (11+) is installed, you may just be able to double click on the JAR file. (Note, on Linux, you may need to right click on the icon and check the "Executable" flag)
+Depending on how your java version (17+) is installed, you may just be able to double click on the JAR file. (Note, on Linux, you may need to right click on the icon and check the "Executable" flag)
  
 If not, you can use the command line command: 
 `  java -jar SpecHDDFileEditor.jar <filename>`
