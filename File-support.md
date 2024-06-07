@@ -39,8 +39,4 @@ It will fallback to treating these files as CODE for display purposes. You can s
 Complex encoding schemes like Speedlock or Alkatraz are not supported.
 All other header blocks can be viewed, moved in the file, but not edited or added.
 
-Some of the text types like MESSAGE and ARCHIVEINFO will be added later.
-
-
-
 
